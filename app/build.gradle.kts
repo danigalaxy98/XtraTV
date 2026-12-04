@@ -29,7 +29,7 @@ android {
         minSdk = 24
         targetSdk = 37
         versionCode = 121
-        versionName = "2.61.0"
+        versionName = "2.61.1"
     }
 
     buildTypes {
